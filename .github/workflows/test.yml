@@ -1,0 +1,13 @@
+name: test-droits
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installer acl
+        run: sudo apt-get update -qq && sudo apt-get install -y acl
+      - name: Mise en place
+        run: sudo bash setup.sh
+      - name: Matrice des droits
+        run: sudo bash test.sh
