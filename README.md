@@ -67,6 +67,14 @@ puis relance `sudo bash setup.sh` et `sudo bash test.sh`.
 - Un nouveau membre d'un groupe n'en profite qu'à sa **prochaine connexion**.
 - Aucun mot de passe n'est stocké dans ce dépôt ; c'est à l'administrateur de les définir.
 
+## Comment ce projet a été réalisé
+
+- La configuration (groupes, dossiers, règles d'accès) a été conçue et testée à la main sur ma VM
+  Ubuntu Server (VirtualBox).
+- La VM ne pouvant pas être publiée sur GitHub (plusieurs Go), elle est reproduite ici sous forme de
+  scripts. Ces scripts d'automatisation ont été rédigés avec l'aide d'une IA à partir de cette
+  configuration, puis vérifiés par `test.sh` et la CI.
+
 ## Licence
 
 MIT
